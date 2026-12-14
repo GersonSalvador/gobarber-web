@@ -12,7 +12,7 @@
     "@types/react-dom": "^16.9.0",
     "@unform/core": "^2.1.0",
     "@unform/web": "^2.1.0",
-    "axios": "^0.19.2",
+    "axios": "^1.16.0",
     "date-fns": "^2.0.0-beta.5",
     "polished": "^3.5.2",
     "react": "^16.13.1",
@@ -20,10 +20,10 @@
     "react-dom": "^16.13.1",
     "react-icons": "^3.10.0",
     "react-router-dom": "^5.1.2",
-    "react-scripts": "3.4.1",
+    "react-scripts": "5.0.1",
     "react-spring": "^8.0.27",
     "styled-components": "^5.1.0",
-    "typescript": "~3.7.2",
+    "typescript": "~4.9.5",
     "uuidv4": "^6.0.8",
     "yup": "^0.28.5"
   },
@@ -65,5 +65,8 @@
     "eslint-plugin-react-hooks": "^2.5.0",
     "eslint-plugin-standard": "^=4.0.0",
     "prettier": "^2.0.5"
+  },
+  "resolutions": {
+    "**/on-headers": "^1.1.0"
   }
 }
